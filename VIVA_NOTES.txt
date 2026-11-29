@@ -1,0 +1,43 @@
+BOUNDARYIQ — QUICK VIVA NOTES
+
+1. What is the project?
+A T20 cricket win-probability prediction system using machine learning.
+
+2. What is the objective?
+Estimate the chance that the team batting second wins, based on the current chase situation.
+
+3. Dataset?
+Cricsheet IPL JSON ball-by-ball data.
+
+4. Algorithm?
+Random Forest Classifier with sigmoid probability calibration.
+
+5. Why Random Forest?
+It combines decision trees and can learn nonlinear relationships in structured match-state data.
+
+6. Live integration?
+The app calls CricketData.org currentMatches API to fetch current match score snapshots.
+
+7. Main features?
+Runs scored, wickets lost, balls remaining, runs required, target, current run rate, required run rate and wickets remaining.
+
+8. Frontend?
+Streamlit.
+
+9. Backend/model?
+Python, Pandas, NumPy and Scikit-learn.
+
+10. What does calibration do?
+It improves the reliability of predicted probabilities so predicted chances better match observed frequencies.
+
+11. Limitation?
+The starter model is designed for T20 second-innings chases and uses a limited set of match-state features.
+
+12. If no live match is running?
+Use Manual Prediction mode and tell the examiner it is a manual test, not a live match.
+
+DEMO COMMANDS
+pip install -r requirements.txt
+python download_dataset.py
+python train_model.py
+streamlit run app.py
